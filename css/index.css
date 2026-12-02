@@ -4,7 +4,7 @@
 body {
     font-family: Arial, sans-serif;
     background-color: #d9b8f9;
-    color: #333;
+    color: #7c349b;
     margin: 0;
     padding: 0;
     line-height: 1.6;
@@ -13,7 +13,7 @@ body {
 
 /* Header and name */
 header {
-    background: linear-gradient(135deg, #8e44ad, #c084fc);
+    background: linear-gradient(135deg, #e1b5f4, #ecdbfc);
     text-align: center;
     padding: 20px;
 }
@@ -23,7 +23,7 @@ h1 {
     font-weight: bold;
     color: rgb(123, 32, 150);
     letter-spacing: 2px;
-    text-shadow: 2px 2px 4px #eaceec;
+    text-shadow: 2px 2px 4px #e7afec;
     margin: 10px 0 20px;
     text-align: center;
 }
@@ -90,10 +90,11 @@ h2 {
     text-align: center;
     font-style: italic;
     font-weight: bold;
-    color: #f6f2f7;
+    color: #1d0b22;
 }
 
 /* Experience section - Flexbox */
+
 #Experience ul {
     list-style: none;
     padding: 0;
@@ -106,16 +107,16 @@ h2 {
 #Experience li {
     background-color: #cba9f0;
     padding: 15px;
-    border-left: 5px solid #8e44ad;
+    border-left: 5px solid #b978d4;
     border-radius: 8px;
-    flex: 1 1 220px;
+    flex: 1 1 22px;
     text-align: center;
     font-style: italic;
     font-weight: bold;
   }
 
 #Experience li strong {
-    color: #7b1185;
+    color: #c644d2;
     font-size: 18px;
     text-align: center;
 }
@@ -128,7 +129,7 @@ h2 {
 /* Skills and Projects */
 #skills ul {
     display: flex;
-    text-align: center;
+    text-align: wrap;
     flex-wrap: wrap;
     gap: 15px;
     list-style: none;
@@ -136,9 +137,11 @@ h2 {
 }
 
 #skills li {
-    background-color: #ac4fd1;
+    background-color: #c8a9ea;
     padding: 10px 15px;
     border-radius: 8px;
+    font-style: italic;
+    font-weight: bold
 }
 
 #Projects ul {
@@ -160,8 +163,8 @@ h2 {
 #Connect a {
     display: inline-block;
     text-decoration: none;
-    color: white;
-    background-color: #8e44ad;
+    color: #7c349b;
+    background-color: #c8a9ea;
     padding: 12px 25px;
     border-radius: 25px;
     font-weight: bold;
@@ -169,7 +172,7 @@ h2 {
 }
 
 #Connect a:hover {
-    background-color: #6c3483;
+    background-color: #e4bbf5;
     transform: scale(1.05);
 }
 
@@ -193,5 +196,93 @@ h2 {
 
     section {
         margin: 20px 12px;
+    }
+}
+
+/* Leave a Message Form */
+#LeaveMessage form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 450px;
+    margin: 0 auto;
+}
+
+#LeaveMessage label {
+    font-weight: bold;
+    color: #7b1185;
+}
+
+#LeaveMessage input,
+#LeaveMessage textarea {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    border: 2px solid #c084fc;
+    border-radius: 8px;
+    box-sizing: border-box;
+    background-color: #f6eaff;
+}
+
+#LeaveMessage textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#LeaveMessage input:focus,
+#LeaveMessage textarea:focus {
+    outline: 2px solid #8e44ad;
+}
+
+/* Submit and Remove Buttons */
+#LeaveMessage button,
+#messages button {
+    background-color: #8e44ad;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#LeaveMessage button:hover,
+#messages button:hover {
+    background-color: #6c3483;
+}
+
+/* Messages */
+#messages li {
+    margin-bottom: 15px;
+    padding: 10px;
+    background-color: #cba9f0;
+    border-radius: 8px;
+}
+
+/* Mobile Form Styling */
+@media (max-width: 600px) {
+    #LeaveMessage form {
+        width: 100%;
+    }
+
+    #LeaveMessage input,
+    #LeaveMessage textarea {
+        padding: 14px;
+        font-size: 16px;
+    }
+
+    #LeaveMessage button,
+    #messages button {
+        width: 100%;
+        min-height: 48px;
+        padding: 14px;
+        font-size: 16px;
+    }
+
+    #messages button {
+        margin-top: 10px;
     }
 }
