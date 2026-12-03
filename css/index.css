@@ -98,15 +98,16 @@ h2 {
 
 #Experience ul {
     list-style: none;
-    padding: 0;
     display: flex;
+    justify-content: center;
     flex-wrap: wrap;
     gap: 15px;
 
 }
 
 #Experience li {
-    background-color: #cba9f0;
+   
+ background-color: #cba9f0;
     padding: 15px;
     border-left: 5px solid #b978d4;
     border-radius: 8px;
@@ -130,7 +131,7 @@ h2 {
 /* Skills and Projects */
 #skills ul {
     display: flex;
-    text-align: wrap;
+    justify-content: center;
     flex-wrap: wrap;
     gap: 15px;
     list-style: none;
@@ -143,7 +144,11 @@ h2 {
     border-radius: 8px;
     font-style: italic;
     font-weight: bold;
+    width: 120px;
     text-align: center;
+    box-sizing: border-box;
+    border-left: 5px solid #b978d4;
+    border-radius: 8px;
 }
 
 #Projects ul {
@@ -170,6 +175,8 @@ h2 {
     padding: 12px 25px;
     border-radius: 25px;
     font-weight: bold;
+      border-left: 5px solid #b978d4;
+    border-radius: 8px;
     transition: background-color 0.3s, transform 0.3s;
 }
 
@@ -254,6 +261,8 @@ h2 {
 #LeaveMessage button:hover,
 #messages button:hover {
     background-color: #e4bbf5;
+    border-left: 5px solid #b978d4;
+    border-radius: 8px;
 }
 
 /* Messages */
