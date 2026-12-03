@@ -21,7 +21,7 @@ header {
 h1 {
     font-size: 42px;
     font-weight: bold;
-    color: rgb(123, 32, 150);
+    color: rgb(117, 58, 176);
     letter-spacing: 2px;
     text-shadow: 2px 2px 4px #e7afec;
     margin: 10px 0 20px;
@@ -41,20 +41,21 @@ nav ul {
     justify-content: center;
     flex-wrap: wrap;
     gap: 25px;
-    padding: 12px;
-    margin: 0;
-    background-color: #dcaeee;
+    padding: 5px;
+    margin: 0px;
+    background-color: #c8a9ea;
     border-radius: 8px;
+    box-shadow: 0 5px 10px rgba(41, 10, 61, 0.1);
 }
 
 nav a {
-    color: white;
+    color: #642e74;;
     text-decoration: none;
     font-weight: bold;
 }
 
 nav a:hover {
-    color: #e9d5ff;
+    color: #e4d5f4;
     text-decoration: underline;
 }
 
@@ -90,7 +91,7 @@ h2 {
     text-align: center;
     font-style: italic;
     font-weight: bold;
-    color: #1d0b22;
+    color: #642e74;
 }
 
 /* Experience section - Flexbox */
@@ -141,7 +142,8 @@ h2 {
     padding: 10px 15px;
     border-radius: 8px;
     font-style: italic;
-    font-weight: bold
+    font-weight: bold;
+    text-align: center;
 }
 
 #Projects ul {
@@ -238,8 +240,8 @@ h2 {
 /* Submit and Remove Buttons */
 #LeaveMessage button,
 #messages button {
-    background-color: #8e44ad;
-    color: white;
+    background-color: #c8a9ea;
+    color: #7c349b;
     border: none;
     border-radius: 8px;
     padding: 12px 20px;
@@ -251,7 +253,7 @@ h2 {
 
 #LeaveMessage button:hover,
 #messages button:hover {
-    background-color: #6c3483;
+    background-color: #e4bbf5;
 }
 
 /* Messages */
