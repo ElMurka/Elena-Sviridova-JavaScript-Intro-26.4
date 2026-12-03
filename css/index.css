@@ -151,10 +151,6 @@ h2 {
     border-radius: 8px;
 }
 
-#Projects ul {
-    padding: 0;
-    list-style: none;
-}
 
 /* Connect section - Flexbox */
 #Connect ul {
@@ -184,6 +180,24 @@ h2 {
     background-color: #e4bbf5;
     transform: scale(1.05);
 }
+
+
+
+/* Projects Section */
+#projects {
+    padding: 20px;
+}
+
+#projects ul {
+    list-style-type: disc;
+    padding-left: 25px;
+}
+
+#projects li {
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
 
 /* Mobile responsive design */
 @media (max-width: 600px) {

@@ -58,3 +58,28 @@ messageForm.addEventListener("submit", function(event) {
 
     event.target.reset();
 });
+
+
+
+// Fetch GitHub Repositories
+fetch("https://api.github.com/users/ElMurka/repos")
+    .then(function(response) {
+        return response.json();
+    })
+    .then(function(data) {
+        let repositories = data;
+        console.log(repositories);
+
+        const projectSection = document.querySelector("#projects");
+        const projectList = projectSection.querySelector("ul");
+
+        for (let i = 0; i < repositories.length; i++) {
+            const project = document.createElement("li");
+            project.innerText = repositories[i].name;
+            projectList.appendChild(project);
+        }
+    })
+    .catch(function(error) {
+        console.log("Error fetching repositories:", error);
+    });
+
