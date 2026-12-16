@@ -12,6 +12,25 @@ copyright.innerHTML = `© ${thisYear} Elena Sviridova. All rights reserved.`;
 
 footer.appendChild(copyright);
 
+const socialLinks = document.createElement("div");
+socialLinks.classList.add("social-links");
+
+socialLinks.innerHTML = `
+    <a href="https://github.com/ElMurka" target="_blank">
+        <img src="https://cdn.simpleicons.org/github/7c349b" alt="GitHub">
+    </a>
+
+  <a href="https://www.linkedin.com/in/elenasviridova/" target="_blank">
+    <img src="https://cdn.jsdelivr.net/npm/simple-icons@v14/icons/linkedin.svg" 
+         alt="LinkedIn">
+</a>
+
+    <a href="mailto:sviridovaoffice@gmail.com">Email</a>
+`; 
+
+footer.appendChild(socialLinks);
+
+
 const skills = ["JavaScript", "HTML", "CSS", "GitHub", "Adobe Photoshop"];
 
 const skillsSection = document.querySelector("#skills");

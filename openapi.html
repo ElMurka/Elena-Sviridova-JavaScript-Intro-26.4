@@ -4,32 +4,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About - Elena Sviridova</title>
-    <link rel="stylesheet" href="openapi.css">
-    <script src="openapi.js" defer></script>
+    <meta name="description" content="Elena Sviridova's Open API project">
+    <title>Open API - Elena Sviridova</title>
+    <link rel="stylesheet" href="css/openapi.css">
+    <script src="js/openapi.js" defer></script>
 </head>
 <body>
 
     <header>
-        <h1>About Me</h1>
+        <h1>My Open API Project</h1>
+
         <nav>
             <ul>
                 <li><a href="index.html">Home</a></li>
-                <li><a href="openapi.html">About</a></li>
+                <li><a href="openapi.html">Open API</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <section>
-            <h2>Welcome to My Page!</h2>
-            <p>Hello! My name is Elena Sviridova.</p>
-            <p>I am learning web development and enjoy working with HTML, CSS, and JavaScript.</p>
+        <section id="about-api">
+            <h2>About This Project</h2>
+            <p>
+                Welcome to my Open API page!
+                This project uses the GitHub API to display
+                information about my GitHub profile.
+            </p>
         </section>
+
+       
+<section id="github">
+    <h2>My GitHub Information</h2>
+
+    <div class="api-buttons">
+        <button id="profile-button" type="button">
+            My Profile
+        </button>
+
+        <button id="repos-button" type="button">
+            My Repositories
+        </button>
+    </div>
+
+    <div id="github-info">
+        <p>Select an option to see my GitHub information.</p>
+    </div>
+</section>
+
     </main>
 
     <footer>
-        <p>© 2026 Elena Sviridova</p>
+        <p>© 2026 Elena Sviridova. All rights reserved.</p>
     </footer>
 
 </body>
