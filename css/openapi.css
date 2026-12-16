@@ -1,4 +1,5 @@
 
+/* General Styles */
 body {
     font-family: Arial, sans-serif;
     background-color: #e0cfed;
@@ -8,6 +9,7 @@ body {
     line-height: 1.6;
 }
 
+/* Header */
 header {
     background: linear-gradient(135deg, #e1b5f4, #ecdbfc);
     text-align: center;
@@ -20,6 +22,7 @@ h1 {
     text-shadow: 2px 2px 4px #e7afec;
 }
 
+/* Navigation */
 nav {
     position: sticky;
     top: 0;
@@ -54,6 +57,7 @@ nav a:hover {
     text-decoration: underline;
 }
 
+/* Sections */
 section {
     max-width: 800px;
     margin: 30px auto;
@@ -63,6 +67,7 @@ section {
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
+/* Headings */
 h2 {
     color: rgb(123, 32, 150);
     text-align: center;
@@ -70,6 +75,7 @@ h2 {
     padding-bottom: 8px;
 }
 
+/* GitHub Information */
 #github-info {
     text-align: center;
     font-size: 18px;
@@ -84,27 +90,22 @@ h2 {
     color: #e4d5f4;
 }
 
-footer {
-    text-align: center;
-    padding: 20px;
+#github-info ul {
+    list-style: none;
+    padding: 0;
 }
 
-@media (max-width: 600px) {
-    h1 {
-        font-size: 30px;
-    }
+#github-info li {
+    text-align: left;
+    margin: 10px;
+    padding: 10px;
+    background-color: #c8a9ea;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
 
-    nav ul {
-        gap: 12px;
-    }
-
-    nav a {
-        font-size: 14px;
-    }
-
-    section {
-        margin: 20px 12px;
-    }
+#github-info li:hover {
+    background-color: #b978d4;
 }
 
 /* API Buttons */
@@ -125,26 +126,50 @@ footer {
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
-    transition: background-color 0.3s;
+    transition: background-color 0.3s, transform 0.2s;
 }
 
 .api-buttons button:hover {
     background-color: #b978d4;
 }
 
-#github-info ul {
-    list-style: none;
-    padding: 0;
+.api-buttons button:active {
+    transform: scale(0.97);
 }
 
-#github-info li {
-    margin: 10px;
-    padding: 10px;
-    background-color: #c8a9ea;
-    border-radius: 8px;
+/* Keyboard Accessibility */
+nav a:focus-visible,
+.api-buttons button:focus-visible,
+#github-info a:focus-visible {
+    outline: 3px solid #642e74;
+    outline-offset: 3px;
 }
 
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
 @media (max-width: 600px) {
+    h1 {
+        font-size: 30px;
+    }
+
+    nav ul {
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    section {
+        margin: 20px 12px;
+        padding: 18px;
+    }
+
     .api-buttons button {
         width: 100%;
     }

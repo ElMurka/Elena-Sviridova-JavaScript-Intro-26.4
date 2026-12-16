@@ -11,6 +11,9 @@ body {
     scroll-behavior: smooth;
 }
 
+html {
+    scroll-behavior: smooth;
+}
 /* Header and name */
 header {
     background: linear-gradient(135deg, #e1b5f4, #ecdbfc);
@@ -49,7 +52,7 @@ nav ul {
 }
 
 nav a {
-    color: #642e74;;
+    color: #4b245c;
     text-decoration: none;
     font-weight: bold;
 }
@@ -88,10 +91,24 @@ h2 {
 
 #About p {
     font-size: 18px;
-    text-align: center;
-    font-style: italic;
-    font-weight: bold;
-    color: #642e74;
+    font-weight: normal;
+    font-style: normal;
+    text-align: left;
+    line-height: 1.8;
+    max-width: 750px;
+    margin: 20px auto;
+    color: #4b245c;
+}
+/* Profile Photo */
+.profile-photo {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid #c8a9ea;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    display: block;
+    margin: 20px auto;
 }
 
 /* Experience section - Flexbox */
@@ -102,6 +119,7 @@ h2 {
     justify-content: center;
     flex-wrap: wrap;
     gap: 15px;
+    padding: 0;
 
 }
 
@@ -115,18 +133,10 @@ h2 {
     text-align: center;
     font-style: italic;
     font-weight: bold;
+    color:#4b245c;
   }
 
-#Experience li strong {
-    color: #c644d2;
-    font-size: 18px;
-    text-align: center;
-}
 
-#Experience li p {
-    margin-bottom: 0;
-    
-}
 
 /* Skills and Projects */
 #skills ul {
@@ -149,6 +159,7 @@ h2 {
     box-sizing: border-box;
     border-left: 5px solid #b978d4;
     border-radius: 8px;
+    color: #4b245c;
 }
 
 
@@ -161,12 +172,13 @@ h2 {
     align-items: center;
     gap: 20px;
     flex-wrap: wrap;
+    
 }
 
 #Connect a {
     display: inline-block;
     text-decoration: none;
-    color: #7c349b;
+    color: #4b245c;
     background-color: #c8a9ea;
     padding: 12px 25px;
     border-radius: 25px;
@@ -311,3 +323,36 @@ h2 {
         margin-top: 10px;
     }
 }
+
+/* Social media links using Flexbox */
+footer {
+    text-align: center;
+    padding: 30px;
+    background-color: #e1b5f4;
+}
+
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.social-links img {
+    width: 30px;
+    height: 30px;
+}
+
+.social-links a {
+    color: #7c349b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.social-links a:hover {
+    opacity: 0.7;
+}
+
