@@ -307,14 +307,7 @@ h2 {
     background-color: #cba9f0;
     border-radius: 8px;
 }
-#messages li {
-    #messages li {
-    margin-bottom: 15px;
-    padding: 10px;
-    background-color: #cba9f0;
-    border-radius: 8px;
-}
-}
+
 
 /* Mobile Form Styling */
 @media (max-width: 600px) {
